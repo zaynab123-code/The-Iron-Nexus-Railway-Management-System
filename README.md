@@ -1,12 +1,11 @@
-# 🚆 The Iron Nexus
+# The Iron Nexus
 
 **Real-Time Railway Management System** — a console application written in C++ with every data structure built from scratch. No STL containers, all memory managed manually.
 
 > Data Structures & Algorithms Project
 
-**Authors:** Aimon Alamgir (24i-065) · Rida Zainab (24i-0521)
 
----
+
 
 ## Table of Contents
 

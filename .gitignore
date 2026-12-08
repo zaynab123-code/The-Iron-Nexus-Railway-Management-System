@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.dat
+.vs/
+.vscode/
+Debug/
+Release/
+x64/
+trains_tree.txt
+seats_tree.txt
